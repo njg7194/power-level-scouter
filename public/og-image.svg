@@ -1,0 +1,50 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a"/>
+      <stop offset="50%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  
+  <!-- Grid pattern -->
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#00ff41" stroke-width="0.3" opacity="0.1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  
+  <!-- Scouter frame -->
+  <ellipse cx="600" cy="315" rx="350" ry="200" fill="none" stroke="#00ff41" stroke-width="4" filter="url(#glow)" opacity="0.8"/>
+  <ellipse cx="600" cy="315" rx="380" ry="220" fill="none" stroke="#00ff41" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Title -->
+  <text x="600" y="250" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="72" fill="#00ff41" filter="url(#glow)">전투력 측정기</text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#00ff41" opacity="0.8">SCOUTER v9.0.0.1</text>
+  
+  <!-- Power level display -->
+  <text x="600" y="400" text-anchor="middle" font-family="Courier New, monospace" font-size="48" fill="#ff8c00" filter="url(#glow)">IT'S OVER 9000!!!</text>
+  
+  <!-- Decorative elements -->
+  <circle cx="200" cy="150" r="8" fill="#00ff41" opacity="0.6"/>
+  <circle cx="1000" cy="150" r="8" fill="#00ff41" opacity="0.6"/>
+  <circle cx="200" cy="480" r="8" fill="#00ff41" opacity="0.6"/>
+  <circle cx="1000" cy="480" r="8" fill="#00ff41" opacity="0.6"/>
+  
+  <!-- Scan lines -->
+  <line x1="100" y1="520" x2="500" y2="520" stroke="#00ff41" stroke-width="2" opacity="0.5"/>
+  <line x1="700" y1="520" x2="1100" y2="520" stroke="#00ff41" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Bottom text -->
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#00ff41" opacity="0.6">당신의 숨겨진 전투력을 측정하세요!</text>
+</svg>
